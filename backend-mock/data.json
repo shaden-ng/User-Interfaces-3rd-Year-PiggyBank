@@ -1,0 +1,50 @@
+{
+  "accounts": [
+    {
+      "id": "1",
+      "balance": 100,
+      "owner": {
+        "id": "1",
+        "name": "Bobby",
+        "image": "https://img.freepik.com/free-vector/smiling-young-man-glasses_1308-174373.jpg?size=626&ext=jpg&ga=GA1.1.2008272138.1728172800&semt=ais_hybrid"
+      }
+    },
+    {
+      "id": "2",
+      "balance": 500,
+      "owner": {
+        "id": "2",
+        "name": "Ossas",
+        "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTMPzcXGTJPqx_UdU5V8f0eVcRmh6596bWGVg&s"
+      }
+    },
+    {
+      "id": "3",
+      "balance": 150,
+      "owner": {
+        "id": "1",
+        "name": "Bobby",
+        "image": "https://img.freepik.com/free-vector/smiling-young-man-glasses_1308-174373.jpg?size=626&ext=jpg&ga=GA1.1.2008272138.1728172800&semt=ais_hybrid"
+      }
+    },
+    {
+      "id": "4",
+      "balance": 40,
+      "owner": {
+        "id": "1",
+        "name": "Bobby",
+        "image": "https://img.freepik.com/free-vector/smiling-young-man-glasses_1308-174373.jpg?size=626&ext=jpg&ga=GA1.1.2008272138.1728172800&semt=ais_hybrid"
+      }
+    },
+    {
+      "id": "5",
+      "balance": 1,
+      "owner": {
+        "id": "1",
+        "name": "Bobby",
+        "image": "https://img.freepik.com/free-vector/smiling-young-man-glasses_1308-174373.jpg?size=626&ext=jpg&ga=GA1.1.2008272138.1728172800&semt=ais_hybrid"
+      }
+    }
+
+  ]
+}
