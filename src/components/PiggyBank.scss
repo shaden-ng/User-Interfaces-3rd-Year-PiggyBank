@@ -1,0 +1,71 @@
+.piggy-bank {
+  aspect-ratio: 1.4;
+  width: 30rem;
+  background-image: url('../assets/img/PiggyBank.png');
+  background-size:  contain;
+  background-position: center;
+  background-repeat: no-repeat;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  .fields {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    line-height: 1;
+    color: black;
+
+    background: rgba(255, 255, 255, 0.4); /* white with transparency */
+    border-radius: 50%;                   /* circle */
+    width: 12rem;                         /* fixed size for circle */
+    height: 12rem;                        /* make width = height for perfect circle */
+    justify-content: center;              /* center text vertically */
+    text-align: center;
+
+    .owner {
+      font-size: 1rem;
+    }
+
+    .balance {
+      font-weight: bold;
+      font-size: 2rem;
+    }
+  }
+}
+
+.piggy-bank {
+  position: relative;
+}
+
+/* Background classes */
+.spidey-red {
+  background-image: url("../assets/img/cat1.png")
+}
+
+.car-img {
+  background-image: url("../assets/img/cat-crying.png");
+}
+
+.spidey-black {
+  background-image: url("../assets/img/crying-cat.png");
+}
+
+.miles-morales {
+  background-image: url("../assets/img/cat-blushing.png");
+}
+
+.controls {
+  position: absolute;
+  top: 1rem;
+  left: 1rem;   /* moved from right: 1rem */
+  display: flex;
+  gap: 0.5rem;
+
+  button {
+    &:hover {
+      transform: scale(1.15);
+    }
+  }
+}
