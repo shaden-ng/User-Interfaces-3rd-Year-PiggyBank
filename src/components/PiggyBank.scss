@@ -2,9 +2,10 @@
   aspect-ratio: 1.4;
   width: 30rem;
   background-image: url('../assets/img/PiggyBank.png');
-  background-size:  contain;
+  background-size: contain;
   background-position: center;
   background-repeat: no-repeat;
+  position: relative;
 
   display: flex;
   justify-content: center;
@@ -18,10 +19,10 @@
     color: black;
 
     background: rgba(255, 255, 255, 0.4); /* white with transparency */
-    border-radius: 50%;                   /* circle */
-    width: 12rem;                         /* fixed size for circle */
-    height: 12rem;                        /* make width = height for perfect circle */
-    justify-content: center;              /* center text vertically */
+    border-radius: 50%; /* circle */
+    width: 12rem; /* fixed size for circle */
+    height: 12rem; /* make width = height for perfect circle */
+    justify-content: center; /* center text vertically */
     text-align: center;
 
     .owner {
@@ -33,10 +34,6 @@
       font-size: 2rem;
     }
   }
-}
-
-.piggy-bank {
-  position: relative;
 }
 
 /* Background classes */
@@ -59,13 +56,27 @@
 .controls {
   position: absolute;
   top: 1rem;
-  left: 1rem;   /* moved from right: 1rem */
+  left: 1rem; /* moved from right: 1rem */
   display: flex;
   gap: 0.5rem;
 
   button {
     &:hover {
-      transform: scale(1.15);
+      transform: scale(1.30);
     }
   }
 }
+
+.piggy-bank-list {
+  display: flex;
+
+  .owner-badge {
+    transform: scale(0.5); /* shrink without messing layout */
+    transform-origin: top right; /* optional: control how they shrink */
+
+    &:hover {
+      transform: scale(0.5); /* shrink without messing layout */
+    }
+  }
+}
+

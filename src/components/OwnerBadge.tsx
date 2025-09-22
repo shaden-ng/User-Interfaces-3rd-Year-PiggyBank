@@ -3,7 +3,7 @@ import "./OwnerBadge.scss";
 
 interface OwnerBadgeProps {
     owner: Owner
-    onclick: () => void
+    onclick?: () => void
 }
 
 export function OwnerBadge({owner, onclick}: OwnerBadgeProps) {

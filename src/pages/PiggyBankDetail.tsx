@@ -6,15 +6,18 @@ export function PiggyBankDetail() {
     const {id} = useParams()
     const {isLoading, isError, account} = useAccount(id!)
 
-    if (isLoading){
+    if (isLoading) {
         return <div>Loading...</div>
     }
 
-    if (isError || !account){
+    if (isError || !account) {
         return <div>Error!</div>
     }
 
     return (
-        <PiggyBank account={account}/>
-    )
+        <div>
+            <PiggyBank account={account}/>
+            <a href="/piggybanks" className="controls button-like">Home</a>
+        </div>
+    );
 }
