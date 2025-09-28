@@ -2,18 +2,27 @@ import "./PiggyBank.scss";
 import type {Account} from "../model/Account.ts";
 import {OwnerBadge} from "./OwnerBadge.tsx";
 import {useEffect, useState} from "react";
+import {type Background, BACKGROUNDS} from "../model/Background.ts";
+import {useUpdateAccount} from "../hooks/useAccounts.ts";
 
 interface PiggyBankProps {
     account: Account
+    onBackgroundUpdated: (background: Background) => void
 }
 
 export function PiggyBank({account}: PiggyBankProps) {
     const [showFields, setShowFields] = useState(false)
-    const backgrounds = ["piggy-bank-default", "spidey-red", "spidey-black", "car-img", "miles-morales"] as const;
-    const [backgroundIndex, setBackgroundIndex] = useState(0);
+    const [, setBackgroundIndex] = useState(0);
+    const { updateAccountMutation } = useUpdateAccount();
 
     /*
-    escape key makes details dissapear
+    Save changes of background
+     */
+
+
+
+    /*
+    escape key makes details disappear
      */
     useEffect(() => {
         if (!showFields) return
@@ -30,8 +39,17 @@ export function PiggyBank({account}: PiggyBankProps) {
     change image of piggybank
      */
     const changeBackgroundIndex = (step: number) => {
-        setBackgroundIndex(i => (i + step + backgrounds.length) % backgrounds.length);
+        setBackgroundIndex(i => {
+            const newIndex = (i + step + BACKGROUNDS.length) % BACKGROUNDS.length;
+            const newBackground = BACKGROUNDS[newIndex];
+            const updatedAccount = {...account, background: newBackground}
+
+            updateAccountMutation(updatedAccount);
+            return newIndex;
+        });
     }
+
+
     const goPrev = () => changeBackgroundIndex(-1);
     const goNext = () => {
         changeBackgroundIndex(+1)
@@ -41,7 +59,7 @@ export function PiggyBank({account}: PiggyBankProps) {
     display piggybank and html
      */
     return (
-        <div className={`piggy-bank ${backgrounds[backgroundIndex]}`}>
+        <div className={`piggy-bank ${account.background}`}>
             <div className="controls">
                 <button onClick={goPrev}>
                     <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="white" viewBox="0 0 24 24">

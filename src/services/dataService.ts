@@ -10,3 +10,8 @@ export async function getAllAccounts(){
     const {data: accounts} = await axios.get<Account[]>("/accounts");
     return accounts;
 }
+
+export async function updateAccount(account: Account) {
+    const {data: updatedAccount} = await axios.put<Account>(`/accounts/${account.id}`, account)
+    return updatedAccount
+}

@@ -1,0 +1,2 @@
+export const BACKGROUNDS = ["piggy-bank-default", "spidey-red", "spidey-black", "car-img", "miles-morales"] as const
+export type Background = typeof BACKGROUNDS[number] // a bit unique TS syntax, this means Background can be one of the strings in BACKGROUNDS

@@ -1,9 +1,13 @@
-import {useAccounts} from "../hooks/useAccount.ts";
+import {useAccounts} from "../hooks/useAccounts.ts";
 import {Link} from "react-router";
-import {OwnerBadge} from "../components/OwnerBadge.tsx";
+import {PiggyBank} from "../components/PiggyBank.tsx";
 
 export function PiggyBankList() {
-    const {isError, accounts} = useAccounts();
+    const {isLoading, isError, accounts} = useAccounts();
+
+    if (isLoading) {
+        return <div>Loading...</div>
+    }
 
     if (isError || !accounts) return <div>Failed to load accounts</div>;
 
@@ -12,8 +16,10 @@ export function PiggyBankList() {
             <h1>Piggy Bank List</h1>
             <div className="piggy-bank-list">
                 {accounts.map((account) => (
-                    <Link to={`/piggybanks/${account.id}`} key={account.id} className="piggy-bank">
-                        <OwnerBadge owner={account.owner}/>
+                    <Link to={`/piggybanks/${account.id}`} key={account.id}>
+                        <PiggyBank account={account} onBackgroundUpdated={() => {
+                        }}></PiggyBank>
+                        {/*<OwnerBadge owner={account.owner}/>*/}
                     </Link>
                 ))}
             </div>

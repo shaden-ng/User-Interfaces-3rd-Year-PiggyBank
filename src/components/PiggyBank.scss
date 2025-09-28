@@ -70,20 +70,27 @@
 
 .piggy-bank-list {
   display: flex;
+  justify-content: center;  /* center horizontally */
+  transform: scale(0.5); /* shrink without messing layout */
 
-  .owner-badge {
+  &:hover {
     transform: scale(0.5); /* shrink without messing layout */
-    transform-origin: top right; /* optional: control how they shrink */
-
-    &:hover {
-      transform: scale(0.5); /* shrink without messing layout */
-    }
   }
 }
 
 
-.piggy-bank-list .piggy-bank{
-  &:hover{
+.piggy-bank-list .piggy-bank {
+  &:hover {
     transform: scale(1.2);
   }
+}
+
+.piggy-bank-list .owner-badge {
+  &:hover {
+    transform: none;
+  }
+}
+
+.piggy-bank-list .controls {
+  display: none;
 }
