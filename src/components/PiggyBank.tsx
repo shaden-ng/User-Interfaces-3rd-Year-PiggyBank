@@ -12,14 +12,15 @@ interface PiggyBankProps {
 
 export function PiggyBank({account}: PiggyBankProps) {
     const [showFields, setShowFields] = useState(false)
-    const [, setBackgroundIndex] = useState(0);
-    const { updateAccountMutation } = useUpdateAccount();
+    // const [, setBackgroundIndex] = useState(0);
+    // Track the current background index for cycling through BACKGROUNDS
+    const initialIndex = BACKGROUNDS.indexOf(account.background) >= 0
+        ? BACKGROUNDS.indexOf(account.background)
+        : 0;
 
-    /*
-    Save changes of background
-     */
+    const [backgroundIndex, setBackgroundIndex] = useState(initialIndex);
 
-
+    const {updateAccountMutation} = useUpdateAccount();
 
     /*
     escape key makes details disappear
@@ -59,7 +60,7 @@ export function PiggyBank({account}: PiggyBankProps) {
     display piggybank and html
      */
     return (
-        <div className={`piggy-bank ${account.background}`}>
+        <div className={`piggy-bank ${BACKGROUNDS[backgroundIndex]}`}>
             <div className="controls">
                 <button onClick={goPrev}>
                     <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="white" viewBox="0 0 24 24">

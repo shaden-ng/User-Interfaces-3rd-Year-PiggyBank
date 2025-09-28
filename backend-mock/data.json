@@ -18,7 +18,7 @@
         "name": "Ossas",
         "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTMPzcXGTJPqx_UdU5V8f0eVcRmh6596bWGVg&s"
       },
-      "background": "car-img"
+      "background": "spidey-red"
     },
     {
       "id": "30",
@@ -28,7 +28,7 @@
         "name": "Abir",
         "image": "https://i.pinimg.com/474x/f5/ed/d8/f5edd838bbfd6b0b921afb53ee10046c.jpg"
       },
-      "background": "miles-morales"
+      "background": "car-img"
     },
     {
       "id": "40",
@@ -38,7 +38,7 @@
         "name": "Drake",
         "image": "https://i.pinimg.com/736x/d5/27/4e/d5274e37da761902b1e178744c4c1eb8.jpg"
       },
-      "background": "spidey-black"
+      "background": "piggy-bank-default"
     },
     {
       "id": "50",
@@ -48,7 +48,7 @@
         "name": "Shaden",
         "image": "https://i1.sndcdn.com/artworks-iEYw3pRhWAGkBjxG-oiF9Xg-t500x500.jpg"
       },
-      "background": "miles-morales"
+      "background": "spidey-black"
     }
   ]
 }
