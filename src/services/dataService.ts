@@ -1,17 +1,17 @@
 import axios from 'axios';
-import type {Account} from "../model/Account.ts";
+import type {PiggyBank} from "../model/PiggyBank.ts";
 
-export async function getAccount(id: string){
-    const {data: account} = await axios.get<Account>(`/accounts/${id}`);
-    return account;
+export async function getPiggyBank(id: string){
+    const {data: piggyBank} = await axios.get<PiggyBank>(`/piggyBanks/${id}`);
+    return piggyBank;
 }
 
-export async function getAllAccounts(){
-    const {data: accounts} = await axios.get<Account[]>("/accounts");
-    return accounts;
+export async function getAllPiggyBanks(){
+    const {data: piggyBank} = await axios.get<PiggyBank[]>("/piggyBanks");
+    return piggyBank;
 }
 
-export async function updateAccount(account: Account) {
-    const {data: updatedAccount} = await axios.put<Account>(`/accounts/${account.id}`, account)
-    return updatedAccount
+export async function updatePiggyBank(piggyBank: PiggyBank) {
+    const {data: updatedPiggyBank} = await axios.put<PiggyBank>(`/piggyBanks/${piggyBank.id}`, piggyBank)
+    return updatedPiggyBank
 }

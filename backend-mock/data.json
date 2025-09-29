@@ -1,5 +1,5 @@
 {
-  "accounts": [
+  "piggyBanks": [
     {
       "id": "10",
       "balance": 100,
@@ -28,7 +28,7 @@
         "name": "Abir",
         "image": "https://i.pinimg.com/474x/f5/ed/d8/f5edd838bbfd6b0b921afb53ee10046c.jpg"
       },
-      "background": "car-img"
+      "background": "miles-morales"
     },
     {
       "id": "40",

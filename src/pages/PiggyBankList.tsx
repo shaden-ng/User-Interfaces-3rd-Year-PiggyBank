@@ -1,25 +1,25 @@
-import {useAccounts} from "../hooks/useAccounts.ts";
+import {usePiggyBanks} from "../hooks/usePiggyBanks.ts";
 import {Link} from "react-router";
-import {PiggyBank} from "../components/PiggyBank.tsx";
+import {PiggyBankView} from "../components/PiggyBankView.tsx";
 
 export function PiggyBankList() {
-    const {isLoading, isError, accounts} = useAccounts();
+    const {isLoading, isError, piggyBanks} = usePiggyBanks();
 
     if (isLoading) {
         return <div>Loading...</div>
     }
 
-    if (isError || !accounts) return <div>Failed to load accounts</div>;
+    if (isError || !piggyBanks) return <div>Failed to load Piggy Banks</div>;
 
     return (
         <div>
             <h1>Piggy Bank List</h1>
             <div className="piggy-bank-list">
-                {accounts.map((account) => (
-                    <Link to={`/piggybanks/${account.id}`} key={account.id}>
-                        <PiggyBank account={account} onBackgroundUpdated={() => {
-                        }}></PiggyBank>
-                        {/*<OwnerBadge owner={account.owner}/>*/}
+                {piggyBanks.map((piggyBank) => (
+                    <Link to={`/piggybanks/${piggyBank.id}`} key={piggyBank.id}>
+                        <PiggyBankView piggyBank={piggyBank} onBackgroundUpdated={() => {
+                        }}></PiggyBankView>
+                        {/*<OwnerBadge owner={piggyBank.owner}/>*/}
                     </Link>
                 ))}
             </div>

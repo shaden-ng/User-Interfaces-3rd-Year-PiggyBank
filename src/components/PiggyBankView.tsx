@@ -1,26 +1,26 @@
-import "./PiggyBank.scss";
-import type {Account} from "../model/Account.ts";
+import "./PiggyBankView.scss";
+import type {PiggyBank} from "../model/PiggyBank.ts";
 import {OwnerBadge} from "./OwnerBadge.tsx";
 import {useEffect, useState} from "react";
 import {type Background, BACKGROUNDS} from "../model/Background.ts";
-import {useUpdateAccount} from "../hooks/useAccounts.ts";
+import {useUpdatePiggyBank} from "../hooks/usePiggyBanks.ts";
 
 interface PiggyBankProps {
-    account: Account
+    piggyBank: PiggyBank
     onBackgroundUpdated: (background: Background) => void
 }
 
-export function PiggyBank({account}: PiggyBankProps) {
+export function PiggyBankView({piggyBank}: PiggyBankProps) {
     const [showFields, setShowFields] = useState(false)
     // const [, setBackgroundIndex] = useState(0);
     // Track the current background index for cycling through BACKGROUNDS
-    const initialIndex = BACKGROUNDS.indexOf(account.background) >= 0
-        ? BACKGROUNDS.indexOf(account.background)
+    const initialIndex = BACKGROUNDS.indexOf(piggyBank.background) >= 0
+        ? BACKGROUNDS.indexOf(piggyBank.background)
         : 0;
 
     const [backgroundIndex, setBackgroundIndex] = useState(initialIndex);
 
-    const {updateAccountMutation} = useUpdateAccount();
+    const {updatePiggyBankMutation} = useUpdatePiggyBank();
 
     /*
     escape key makes details disappear
@@ -43,9 +43,9 @@ export function PiggyBank({account}: PiggyBankProps) {
         setBackgroundIndex(i => {
             const newIndex = (i + step + BACKGROUNDS.length) % BACKGROUNDS.length;
             const newBackground = BACKGROUNDS[newIndex];
-            const updatedAccount = {...account, background: newBackground}
+            const updatedAccount = {...piggyBank, background: newBackground}
 
-            updateAccountMutation(updatedAccount);
+            updatePiggyBankMutation(updatedAccount);
             return newIndex;
         });
     }
@@ -73,10 +73,10 @@ export function PiggyBank({account}: PiggyBankProps) {
                     </svg>
                 </button>
             </div>
-            <OwnerBadge owner={account.owner} onclick={() => setShowFields(!showFields)}/>
+            <OwnerBadge owner={piggyBank.owner} onclick={() => setShowFields(!showFields)}/>
             {showFields && <div className="fields">
-                <div className="owner">{account.owner.name}'s Piggy Bank</div>
-                <div className="balance">Balance: {account.balance}</div>
+                <div className="owner">{piggyBank.owner.name}'s Piggy Bank</div>
+                <div className="balance">Balance: {piggyBank.balance}</div>
             </div>}
         </div>
     )
