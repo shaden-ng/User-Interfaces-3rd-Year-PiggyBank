@@ -43,9 +43,9 @@ export function PiggyBankView({piggyBank}: PiggyBankProps) {
         setBackgroundIndex(i => {
             const newIndex = (i + step + BACKGROUNDS.length) % BACKGROUNDS.length;
             const newBackground = BACKGROUNDS[newIndex];
-            const updatedAccount = {...piggyBank, background: newBackground}
+            const updatedPiggyBank = {...piggyBank, background: newBackground}
 
-            updatePiggyBankMutation(updatedAccount);
+            updatePiggyBankMutation(updatedPiggyBank);
             return newIndex;
         });
     }
