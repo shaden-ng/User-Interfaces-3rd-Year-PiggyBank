@@ -2,7 +2,7 @@ import axios from 'axios';
 import type {PiggyBank} from "../model/PiggyBank.ts";
 
 export async function getPiggyBank(id: string){
-    const {data: piggyBank} = await axios.get<PiggyBank>(`/piggyBanks/${id}`);
+    const {data: piggyBank} = await axios.get<PiggyBank>(`/piggyBanks/${id}? embed=donations`);
     return piggyBank;
 }
 

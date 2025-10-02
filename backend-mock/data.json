@@ -2,13 +2,54 @@
   "piggyBanks": [
     {
       "id": "10",
-      "balance": 100,
+      "balance": 275,
       "owner": {
         "id": "1",
         "name": "Bobby",
         "image": "https://img.freepik.com/free-vector/smiling-young-man-glasses_1308-174373.jpg?size=626&ext=jpg&ga=GA1.1.2008272138.1728172800&semt=ais_hybrid"
       },
-      "background": "car-img"
+      "background": "car-img",
+      "donations": [
+        {
+          "amount": 50,
+          "shortMessage": "Happy Birthday!",
+          "longMessage": "You're a good girl, I love you",
+          "timestamp": "2025-09-12T13:57:24.662Z",
+          "piggybankId": 10,
+          "sponsor": {
+            "id": "4",
+            "name": "Grandma",
+            "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSOCmia2n8Hi3WdZg7QDSCUkrOhzdK989lw0g&s"
+          },
+          "id": 1
+        },
+        {
+          "amount": 25,
+          "shortMessage": "Good luck!",
+          "longMessage": "I hope this helps you reach your goal.",
+          "timestamp": "2025-09-28T15:20:11.210Z",
+          "piggybankId": 10,
+          "sponsor": {
+            "id": "6",
+            "name": "Samantha",
+            "image": "https://randomuser.me/api/portraits/women/65.jpg"
+          },
+          "id": 3
+        },
+        {
+          "amount": 120,
+          "shortMessage": "For your dreams",
+          "longMessage": "Never give up, this is just a small push from me.",
+          "timestamp": "2025-09-25T09:05:48.900Z",
+          "piggybankId": 10,
+          "sponsor": {
+            "id": "7",
+            "name": "Michael",
+            "image": "https://randomuser.me/api/portraits/men/22.jpg"
+          },
+          "id": 4
+        }
+      ]
     },
     {
       "id": "20",
@@ -18,27 +59,163 @@
         "name": "Ossas",
         "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTMPzcXGTJPqx_UdU5V8f0eVcRmh6596bWGVg&s"
       },
-      "background": "spidey-red"
+      "background": "spidey-black",
+      "donations": [
+        {
+          "amount": 45,
+          "shortMessage": "Cheers!",
+          "longMessage": "Celebrate the little wins, they add up.",
+          "timestamp": "2025-09-18T14:10:32.000Z",
+          "piggybankId": 20,
+          "sponsor": {
+            "id": "10",
+            "name": "Lucas",
+            "image": "https://randomuser.me/api/portraits/men/60.jpg"
+          },
+          "id": 7
+        },
+        {
+          "amount": 15,
+          "shortMessage": "Stay strong",
+          "longMessage": "Just a little something to remind you you’re not alone.",
+          "timestamp": "2025-09-15T08:44:21.000Z",
+          "piggybankId": 20,
+          "sponsor": {
+            "id": "11",
+            "name": "Emily",
+            "image": "https://randomuser.me/api/portraits/women/44.jpg"
+          },
+          "id": 8
+        },
+        {
+          "amount": 200,
+          "shortMessage": "Big step",
+          "longMessage": "This should cover part of your next big milestone. Keep going!",
+          "timestamp": "2025-09-05T19:12:59.000Z",
+          "piggybankId": 20,
+          "sponsor": {
+            "id": "12",
+            "name": "Anthony",
+            "image": "https://randomuser.me/api/portraits/men/35.jpg"
+          },
+          "id": 9
+        },
+        {
+          "amount": 80,
+          "shortMessage": "With love",
+          "longMessage": "Sending good vibes and support your way 💖",
+          "timestamp": "2025-09-03T11:25:47.000Z",
+          "piggybankId": 20,
+          "sponsor": {
+            "id": "13",
+            "name": "Sophia",
+            "image": "https://randomuser.me/api/portraits/women/19.jpg"
+          },
+          "id": 10
+        },
+        {
+          "amount": 5,
+          "shortMessage": "Tiny push",
+          "longMessage": "Every little bit helps. Keep smiling!",
+          "timestamp": "2025-08-30T16:05:10.000Z",
+          "piggybankId": 20,
+          "sponsor": {
+            "id": "14",
+            "name": "Daniel",
+            "image": "https://randomuser.me/api/portraits/men/77.jpg"
+          },
+          "id": 11
+        },
+        {
+          "amount": 95,
+          "shortMessage": "Keep shining",
+          "longMessage": "Your hard work inspires us all, proud to support you!",
+          "timestamp": "2025-08-25T07:50:00.000Z",
+          "piggybankId": 20,
+          "sponsor": {
+            "id": "15",
+            "name": "Isabella",
+            "image": "https://randomuser.me/api/portraits/women/32.jpg"
+          },
+          "id": 12
+        }
+      ]
     },
     {
       "id": "30",
-      "balance": 150,
+      "balance": 460,
       "owner": {
         "id": "3",
         "name": "Abir",
         "image": "https://i.pinimg.com/474x/f5/ed/d8/f5edd838bbfd6b0b921afb53ee10046c.jpg"
       },
-      "background": "miles-morales"
+      "background": "car-img",
+      "donations": [
+        {
+          "amount": 300,
+          "shortMessage": "Proud of you!",
+          "longMessage": "This is from all of us, we believe in you.",
+          "timestamp": "2025-09-10T18:15:00.000Z",
+          "piggybankId": 30,
+          "sponsor": {
+            "id": "9",
+            "name": "Shaden",
+            "image": "https://i.pinimg.com/1200x/b5/d3/ba/b5d3ba35d5addbe4cd0671f258d49c96.jpg"
+          },
+          "id": 6
+        },
+        {
+          "amount": 10,
+          "shortMessage": "A little gift",
+          "longMessage": "It’s not much but I hope it brings you joy ❤️",
+          "timestamp": "2025-09-20T21:30:55.133Z",
+          "piggybankId": 30,
+          "sponsor": {
+            "id": "8",
+            "name": "SpongeBob",
+            "image": "https://p1.hiclipart.com/preview/743/631/653/23-s-spongebob-squarepants-wearing-pink-scarf.jpg"
+          },
+          "id": 5
+        }
+      ]
     },
     {
       "id": "40",
-      "balance": 40,
+      "balance": 210,
       "owner": {
         "id": "4",
         "name": "Drake",
         "image": "https://i.pinimg.com/736x/d5/27/4e/d5274e37da761902b1e178744c4c1eb8.jpg"
       },
-      "background": "piggy-bank-default"
+      "background": "piggy-bank-default",
+      "donations": [
+        {
+          "amount": 70,
+          "shortMessage": "Happy New Year!",
+          "longMessage": "Merry Xmas and Happy New Year",
+          "timestamp": "2025-09-29T11:41:02.521Z",
+          "piggybankId": 40,
+          "sponsor": {
+            "id": "4",
+            "name": "Robert",
+            "image": "https://i1.sndcdn.com/avatars-zAo5N9j7XXVVwKPC-6lrkmw-t1080x1080.jpg"
+          },
+          "id": 2
+        },
+        {
+          "amount": 100,
+          "shortMessage": "Thanks for the invite!",
+          "longMessage": "The diddy party was absolutely crazy",
+          "timestamp": "2025-09-09T11:41:02.521Z",
+          "piggybankId": 40,
+          "sponsor": {
+            "id": "5",
+            "name": "Justin Bieber",
+            "image": "https://images.destentor.nl/YjgyMTMzYWI5NWJjZTJkN2RmMDMvZGlvLzYyOTgzMTU4L2ZpbGwvODkwLzkwMA/een-nog-jonge-justin-bieber"
+          },
+          "id": 7
+        }
+      ]
     },
     {
       "id": "50",
@@ -48,7 +225,8 @@
         "name": "Shaden",
         "image": "https://i1.sndcdn.com/artworks-iEYw3pRhWAGkBjxG-oiF9Xg-t500x500.jpg"
       },
-      "background": "spidey-black"
+      "background": "spidey-black",
+      "donations": []
     }
   ]
 }
