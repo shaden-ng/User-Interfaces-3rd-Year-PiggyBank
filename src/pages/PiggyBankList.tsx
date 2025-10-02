@@ -23,25 +23,33 @@ export function PiggyBankList() {
             </div>
 
             {view === "ownerCard" && (
-                <div>
-                    <h1>Owner Cards</h1>
-                    <Box
-                        display="flex"
-                        justifyContent="center"
-                        gap={4}
-                        flexWrap="wrap"
-                        sx={{minHeight: "440px"}}
-                    >
-                        {piggyBanks.map((piggyBank) => (
-                            <Link to={`/piggybanks/${piggyBank.id}`}
-                                  key={piggyBank.id}
-                                  style={{textDecoration: "none"}}
+                <Box
+                    display="flex"
+                    justifyContent="center"
+                    gap={4}
+                    flexWrap="wrap"
+                >
+                    {piggyBanks.map((piggyBank) => (
+                        <Link
+                            to={`/piggybanks/${piggyBank.id}`}
+                            key={piggyBank.id}
+                            style={{ textDecoration: "none" }}
+                        >
+                            <Box
+                                sx={{
+                                    transition: "transform 0.2s ease, box-shadow 0.2s ease",
+                                    "&:hover": {
+                                        transform: "scale(1.2)",
+                                    },
+                                    borderRadius: "12px",
+                                    overflow: "hidden",
+                                }}
                             >
-                                <OwnerCard owner={piggyBank.owner}></OwnerCard>
-                            </Link>
-                        ))}
-                    </Box>
-                </div>
+                                <OwnerCard owner={piggyBank.owner} />
+                            </Box>
+                        </Link>
+                    ))}
+                </Box>
             )}
 
             {view === "piggyBanks" && (

@@ -1,11 +1,9 @@
 import type {Owner} from "./Owner.ts";
 import type {Background} from "./Background.ts";
-import type {Donation} from "./Donation.ts";
 
 export type PiggyBank = {
-    id: number,
+    id: string,
     owner: Owner,
     balance: number
     background: Background
-    donations: Donation[]
 }

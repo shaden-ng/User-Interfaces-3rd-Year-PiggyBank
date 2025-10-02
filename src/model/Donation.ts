@@ -2,7 +2,7 @@ export type Donation = {
     id: string
     amount: number
     timestamp: Date
-    piggybankId: number
+    piggybankId: string
     shortMessage: string
     longMessage: string
     sponsor: {
@@ -11,3 +11,5 @@ export type Donation = {
         image: string
     }
 }
+
+export type NewDonation = Omit<Donation, "id">
