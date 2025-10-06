@@ -4,6 +4,7 @@ import {OwnerBadge} from "./OwnerBadge.tsx";
 import {useEffect, useState} from "react";
 import {type Background, BACKGROUNDS} from "../model/Background.ts";
 import {useUpdatePiggyBank} from "../hooks/usePiggyBanks.ts";
+import { useLocalStorage } from 'usehooks-ts';
 
 interface PiggyBankProps {
     piggyBank: PiggyBank
@@ -11,7 +12,7 @@ interface PiggyBankProps {
 }
 
 export function PiggyBankView({piggyBank}: PiggyBankProps) {
-    const [showFields, setShowFields] = useState(false)
+    const [showFields, setShowFields] = useLocalStorage("show-fields", true)
     // const [, setBackgroundIndex] = useState(0);
     // Track the current background index for cycling through BACKGROUNDS
     const initialIndex = BACKGROUNDS.indexOf(piggyBank.background) >= 0
@@ -34,7 +35,7 @@ export function PiggyBankView({piggyBank}: PiggyBankProps) {
         }
         window.addEventListener("keydown", onKeyDown);
         return () => window.removeEventListener("keydown", onKeyDown);
-    }, [showFields])
+    }, [setShowFields, showFields])
 
     /*
     change image of piggybank

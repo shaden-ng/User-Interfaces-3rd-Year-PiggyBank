@@ -18,7 +18,7 @@
         "name": "Ossas",
         "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTMPzcXGTJPqx_UdU5V8f0eVcRmh6596bWGVg&s"
       },
-      "background": "spidey-black"
+      "background": "miles-morales"
     },
     {
       "id": "30",
@@ -222,97 +222,6 @@
       "id": 7
     },
     {
-      "amount": 10,
-      "shortMessage": "This is for you❤️",
-      "longMessage": "dsds",
-      "piggybankId": "40",
-      "sponsor": {
-        "id": "6",
-        "name": "Grandma",
-        "image": "https://media.tenor.com/SKgvs1DwZ8QAAAAe/diddy.png"
-      },
-      "timestamp": "2025-10-02T11:09:02.175Z",
-      "id": 13
-    },
-    {
-      "amount": 10,
-      "shortMessage": "This is for you❤️",
-      "longMessage": "qdq",
-      "piggybankId": "20",
-      "sponsor": {
-        "id": "6",
-        "name": "Grandma",
-        "image": "https://media.tenor.com/SKgvs1DwZ8QAAAAe/diddy.png"
-      },
-      "timestamp": "2025-10-02T11:10:18.111Z",
-      "id": 14
-    },
-    {
-      "amount": "42",
-      "shortMessage": "ddsdd",
-      "longMessage": "dsdsdsdd",
-      "piggybankId": "30",
-      "sponsor": {
-        "id": "6",
-        "name": "Grandma",
-        "image": "https://media.tenor.com/SKgvs1DwZ8QAAAAe/diddy.png"
-      },
-      "timestamp": "2025-10-02T11:15:02.014Z",
-      "id": 15
-    },
-    {
-      "amount": 10,
-      "shortMessage": "This is for you❤️",
-      "longMessage": "fffff",
-      "piggybankId": "30",
-      "sponsor": {
-        "id": "6",
-        "name": "Grandma",
-        "image": "https://media.tenor.com/SKgvs1DwZ8QAAAAe/diddy.png"
-      },
-      "timestamp": "2025-10-02T11:56:47.855Z",
-      "id": 16
-    },
-    {
-      "amount": 10,
-      "shortMessage": "This is for you❤️",
-      "longMessage": "test",
-      "piggybankId": "50",
-      "sponsor": {
-        "id": "6",
-        "name": "Grandma",
-        "image": "https://media.tenor.com/SKgvs1DwZ8QAAAAe/diddy.png"
-      },
-      "timestamp": "2025-10-02T12:12:15.211Z",
-      "id": 17
-    },
-    {
-      "amount": "45",
-      "shortMessage": "hallo",
-      "longMessage": "l",
-      "piggybankId": "50",
-      "sponsor": {
-        "id": "6",
-        "name": "Grandma",
-        "image": "https://media.tenor.com/SKgvs1DwZ8QAAAAe/diddy.png"
-      },
-      "timestamp": "2025-10-02T12:12:35.451Z",
-      "id": 18
-    },
-    {
-      "amount": "4",
-      "shortMessage": "sdsds",
-      "longMessage": "dsdsd",
-      "piggybankId": "50",
-      "sponsor": {
-        "id": "6",
-        "name": "Grandma",
-        "image": "https://media.tenor.com/SKgvs1DwZ8QAAAAe/diddy.png"
-      },
-      "timestamp": "2025-10-02T12:13:00.635Z",
-      "id": 19
-    },
-    {
       "amount": "1000",
       "shortMessage": "Spread Them Cheeks",
       "longMessage": "With Oil",
@@ -324,6 +233,36 @@
       },
       "timestamp": "2025-10-02T18:21:04.096Z",
       "id": 20
+    },
+    {
+      "amount": 200,
+      "shortMessage": "From me",
+      "longMessage": "Im so proud of you :)",
+      "piggybankId": "30",
+      "sponsor": {
+        "id": "6",
+        "name": "Diddy",
+        "image": "https://media.tenor.com/SKgvs1DwZ8QAAAAe/diddy.png"
+      },
+      "timestamp": "2025-10-06T21:28:22.391Z",
+      "id": 21
+    }
+  ],
+  "currencies": [
+    {
+      "name": "Euro",
+      "symbol": "€",
+      "conversionRate": 1
+    },
+    {
+      "name": "Dollar",
+      "symbol": "$",
+      "conversionRate": 1.5
+    },
+    {
+      "name": "Philipine Pesos",
+      "symbol": "₱",
+      "conversionRate": 60
     }
   ]
 }

@@ -2,25 +2,53 @@ import {Link, useParams} from "react-router";
 import {usePiggyBank, useUpdatePiggyBank} from "../hooks/usePiggyBanks.ts";
 import {PiggyBankView} from "../components/PiggyBankView.tsx";
 import {DonationList} from "../components/DonationList.tsx";
-import {Button, Stack, Typography} from "@mui/material";
-import {useState} from "react";
-import {DonationDialog} from "../components/DonationDialog.tsx";
-import {useDonationsByPiggyBank} from "../hooks/useDonations.ts";
+import {
+    Button, CircularProgress,
+    Stack,
+    Typography
+} from "@mui/material";
+import {useContext, useState} from "react";
+import {useAddDonation, useDonationsByPiggyBank} from "../hooks/useDonations.ts";
+import {CurrencySelector} from "../components/CurrencySelector.tsx";
+import AddDonationDialog, {type DonationFormValues} from "../components/AddDonationDialog.tsx";
+import {convertFromCurrency} from "../services/utils/currencyUtils.ts";
+import CurrencyContext from "../contexts/CurrencyContext.ts";
+
+const hardCodedSponsor = {
+    id: '6',
+    name: 'Diddy',
+    image: "https://media.tenor.com/SKgvs1DwZ8QAAAAe/diddy.png",
+}
 
 function PiggyBankDetail() {
     const {id} = useParams<{ id: string }>()
     const {piggyBank, isLoading, isError: isErrorLoading} = usePiggyBank(id!)
     const {updatePiggyBankMutation, isPending, isError: isErrorUpdating} = useUpdatePiggyBank()
     const {donations} = useDonationsByPiggyBank(piggyBank!)
+    const {isPending: isPendingAddDonation, isError: isErrorAddDonation, addNewDonation} = useAddDonation(id!)
+    const {selectedCurrency} = useContext(CurrencyContext)
 
-    const [openDialog, setOpenDialog] = useState(false);
+    // const [openDialog, setOpenDialog] = useState(false);
 
-    if (isLoading || isPending) {
-        return <div>Operation in progress...</div>
+    const [isAddDonationDialogOpen, setAddDonationDialogOpen] = useState(false)
+
+    if (isLoading || isPending|| isPendingAddDonation) {
+        return <CircularProgress/>
     }
 
-    if (isErrorLoading || isErrorUpdating || !piggyBank) {
+    if (isErrorLoading || isErrorUpdating || !piggyBank || isErrorAddDonation) {
         return <div>Error!</div>
+    }
+
+    function handleAddDonation(donation: DonationFormValues) {
+        addNewDonation({
+            ...donation,
+            amount: convertFromCurrency(selectedCurrency, donation.amount),
+            piggybankId: id!,
+            sponsor: hardCodedSponsor,
+            timestamp: new Date()
+        })
+        setAddDonationDialogOpen(false)
     }
 
     return (
@@ -53,11 +81,12 @@ function PiggyBankDetail() {
                                 transform: "scale(1.30)"
                             }
                         }}
-                        onClick={() => setOpenDialog(true)}
+                        onClick={() => setAddDonationDialogOpen(true)}
                     >
                         DONATE
                     </Button>
                 </Stack>
+                <CurrencySelector/>
             </div>
             <div className={"piggy-bank-donation"}>
                 <PiggyBankView piggyBank={piggyBank} onBackgroundUpdated={(background) => {
@@ -68,11 +97,16 @@ function PiggyBankDetail() {
                 </div>
             </div>
             {/* Donation dialog */}
-            <DonationDialog
-                piggyBank={piggyBank}
-                isOpen={openDialog}
-                onClose={() => setOpenDialog(false)}
-            />
+            {/*<DonationDialog*/}
+            {/*    piggyBank={piggyBank}*/}
+            {/*    isOpen={openDialog}*/}
+            {/*    onClose={() => setOpenDialog(false)}*/}
+            {/*/>*/}
+            <AddDonationDialog
+            isOpen={isAddDonationDialogOpen}
+            onAddDonation={handleAddDonation}
+            onClose={() => setAddDonationDialogOpen(false)}>
+            </AddDonationDialog>
         </div>
     );
 }
